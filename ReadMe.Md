@@ -2,7 +2,9 @@
 
 # 🐧 Linux Kernel Internals & System Design
 
-### *A hands-on deep dive from silicon to scheduler — CPU simulation, kernel internals, and NVIDIA-style system design*
+**CPU simulation** · Scheduling · Interrupts · Kernel development
+
+[Boot to Kernel](https://github.com/nilprajapati97/02_Boot2Kernel) · [Design Decode](https://github.com/nilprajapati97/01_DesignDecode) · [Systems Programming](https://github.com/nilprajapati97/11_Class_Training)
 
 [![C](https://img.shields.io/badge/Language-C-blue?logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Python](https://img.shields.io/badge/Assembler-Python-yellow?logo=python&logoColor=white)](https://www.python.org/)
@@ -13,6 +15,14 @@
 </div>
 
 ---
+
+## Start with the code
+
+| Question | Entry point |
+| --- | --- |
+| How does the simulator execute arithmetic? | [CPU entry point](01_SingleThreaded_CPU/Implementation/src/main.c) · [ALU](01_SingleThreaded_CPU/Implementation/src/alu.c) |
+| How does a scheduler choose work? | [Scheduler implementation](02_Scheduler/01_Sample/Scheduler/scheduler.c) · [Thread example](02_Scheduler/01_Sample/Scheduler/thread_simple.c) |
+| How does the kernel manage memory during startup? | [Boot](04_Kernel_Devlopment/02_Kernel_Devlopment/docs/day01-boot.md) · [Early allocation](04_Kernel_Devlopment/02_Kernel_Devlopment/docs/day08-bootmem.md) · [Buddy allocator](04_Kernel_Devlopment/02_Kernel_Devlopment/docs/day09-buddy.md) |
 
 ## 📋 Table of Contents
 
