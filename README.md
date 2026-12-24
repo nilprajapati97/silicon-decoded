@@ -1,12 +1,39 @@
 <div align="center">
 
-![Silicon Decoded](https://capsule-render.vercel.app/api?type=waving&color=0:0A1A2E,50:1E3A5F,100:00BFFF&height=180&section=header&text=Silicon%20Decoded&fontSize=48&fontColor=ffffff)
+![Silicon Decoded — Computer Architecture & Kernel Design](assets/engineering-banner.svg)
 
-[Embedded Linux Handbook](https://github.com/nilprajapati97/embedded-linux-handbook) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
+**Computer Architecture & Kernel Design**
+
+[Start here](#start-here) · [Roadmap](#architecture-roadmap) · [CPU reading guide](#reading-guide) · [Instruction exercise](#try-tracing-an-addition)
 
 </div>
 
-**Computer architecture · Single-threaded CPU**
+## About
+
+A systems-design reference exploring the connection between CPU architecture, operating-system scheduling, interrupt handling and low-level kernel development. The notes and examples are for study and experimentation.
+
+## Start here
+
+| Track | Focus |
+| :--- | :--- |
+| [Single-threaded CPU](01_SingleThreaded_CPU/) | Instruction execution, datapath, memory and ALU |
+| [Scheduler](02_Scheduler/) | Scheduling concepts and design |
+| [High-frequency ISR design](03_High_Frequency_ISR_Design_Guide/) | Interrupt handling and system responsiveness |
+| [Kernel development](04_Kernel_Devlopment/) | Low-level kernel concepts and experiments |
+| [Technical questions](Questions.Md) | Review and interview preparation |
+
+## Architecture roadmap
+
+```mermaid
+flowchart LR
+  A[Instruction encoding] --> B[Decode]
+  B --> C[Execute]
+  C --> D[Memory and writeback]
+  D --> E[CPU and OS interaction]
+  E --> F[Scheduling and interrupts]
+```
+
+## CPU deep dive
 
 How does a sequence of bits turn into an arithmetic operation? Follow one instruction from its encoding to the hardware that executes it.
 
@@ -35,3 +62,7 @@ flowchart TD
 ```
 
 Now change the operation to subtraction. Which control signal changes, and which parts of the data path stay the same?
+
+## Related repositories
+
+[Embedded Linux Handbook](https://github.com/nilprajapati97/embedded-linux-handbook) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
