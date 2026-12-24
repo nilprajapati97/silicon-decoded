@@ -53,7 +53,7 @@ Five pillars of this repository:
 ```
 05_LKI_System_Design/
 │
-├── 01_SingleThreaded_CPU/          ← CPU simulator built from scratch
+├── 01-single-threaded-cpu/          ← CPU simulator built from scratch
 │   ├── Architecture/               ← 10 design documents (ISA → toolchain)
 │   ├── Implementation/             ← C source, Python assembler, QEMU scripts
 │   │   ├── src/                    ← cpu.c, alu.c, decoder.c, memory.c, main.c
@@ -158,16 +158,16 @@ A **fully self-contained 32-bit RISC CPU simulator** written in C, with a custom
 
 | # | Document | What It Covers |
 |---|----------|----------------|
-| 00 | [Overview](./01_SingleThreaded_CPU/Architecture/00_Overview.md) | System diagram, design philosophy, data flow |
-| 01 | [ISA](./01_SingleThreaded_CPU/Architecture/01_ISA.md) | Instruction encoding, opcode table, register aliases |
-| 02 | [Memory Model](./01_SingleThreaded_CPU/Architecture/02_Memory_Model.md) | 1 MiB flat memory, address map |
-| 03 | [ALU](./01_SingleThreaded_CPU/Architecture/03_ALU.md) | All arithmetic/logic operations, flag semantics |
-| 04 | [Decoder](./01_SingleThreaded_CPU/Architecture/04_Decoder.md) | Bit extraction, sign extension, disassembler |
-| 05 | [CPU Core](./01_SingleThreaded_CPU/Architecture/05_CPU_Core.md) | State machine, 4-stage cycle, `cpu_step` / `cpu_run` |
-| 06 | [Assembler](./01_SingleThreaded_CPU/Architecture/06_Assembler.md) | Two-pass assembler, label resolution, syntax reference |
-| 07 | [Toolchain & Build](./01_SingleThreaded_CPU/Architecture/07_Toolchain_Build.md) | Makefile, native vs ARM cross-compilation |
-| 08 | [Fibonacci Walkthrough](./01_SingleThreaded_CPU/Architecture/08_Fibonacci_Walkthrough.md) | Step-by-step trace of Fibonacci execution |
-| 09 | [Interview: CPU Design](./01_SingleThreaded_CPU/Architecture/09_Interview_CPU_Design.md) | CPU architecture interview Q&A |
+| 00 | [Overview](./01-single-threaded-cpu/Architecture/00_Overview.md) | System diagram, design philosophy, data flow |
+| 01 | [ISA](./01-single-threaded-cpu/Architecture/01_ISA.md) | Instruction encoding, opcode table, register aliases |
+| 02 | [Memory Model](./01-single-threaded-cpu/Architecture/02_Memory_Model.md) | 1 MiB flat memory, address map |
+| 03 | [ALU](./01-single-threaded-cpu/Architecture/03_ALU.md) | All arithmetic/logic operations, flag semantics |
+| 04 | [Decoder](./01-single-threaded-cpu/Architecture/04_Decoder.md) | Bit extraction, sign extension, disassembler |
+| 05 | [CPU Core](./01-single-threaded-cpu/Architecture/05_CPU_Core.md) | State machine, 4-stage cycle, `cpu_step` / `cpu_run` |
+| 06 | [Assembler](./01-single-threaded-cpu/Architecture/06_Assembler.md) | Two-pass assembler, label resolution, syntax reference |
+| 07 | [Toolchain & Build](./01-single-threaded-cpu/Architecture/07_Toolchain_Build.md) | Makefile, native vs ARM cross-compilation |
+| 08 | [Fibonacci Walkthrough](./01-single-threaded-cpu/Architecture/08_Fibonacci_Walkthrough.md) | Step-by-step trace of Fibonacci execution |
+| 09 | [Interview: CPU Design](./01-single-threaded-cpu/Architecture/09_Interview_CPU_Design.md) | CPU architecture interview Q&A |
 
 ### Log Analysis Scenarios
 
@@ -175,16 +175,16 @@ Ten real execution traces analyzed at the instruction level:
 
 | # | Scenario | What It Demonstrates |
 |---|----------|----------------------|
-| 01 | [Normal Fibonacci Run](./01_SingleThreaded_CPU/Log_Analysis/01_Normal_Fibonacci_Run/) | Correct execution trace, register state |
-| 02 | [Infinite Loop Detection](./01_SingleThreaded_CPU/Log_Analysis/02_Infinite_Loop_Detection/) | PC cycle detection, cycle limit enforcement |
-| 03 | [Division By Zero](./01_SingleThreaded_CPU/Log_Analysis/03_Division_By_Zero/) | Fault handling, trap mechanism |
-| 04 | [Stack Overflow](./01_SingleThreaded_CPU/Log_Analysis/04_Stack_Overflow/) | SP tracking, memory boundary violation |
-| 05 | [Illegal Opcode Fault](./01_SingleThreaded_CPU/Log_Analysis/05_Illegal_Opcode_Fault/) | Undefined instruction exception |
-| 06 | [Memory Out Of Bounds](./01_SingleThreaded_CPU/Log_Analysis/06_Memory_Out_Of_Bounds/) | Address space violation |
-| 07 | [Function Call & Return](./01_SingleThreaded_CPU/Log_Analysis/07_Function_Call_Return/) | Call stack discipline, link register use |
-| 08 | [Large Immediate Encoding](./01_SingleThreaded_CPU/Log_Analysis/08_Large_Immediate_Encoding/) | Sign extension, 12-bit immediate limits |
-| 09 | [Off-By-One Loop Bug](./01_SingleThreaded_CPU/Log_Analysis/09_Off_By_One_Loop_Bug/) | Flag-based branch condition errors |
-| 10 | [Flag Dependency Chain](./01_SingleThreaded_CPU/Log_Analysis/10_Flag_Dependency_Chain/) | Multi-instruction flag propagation |
+| 01 | [Normal Fibonacci Run](./01-single-threaded-cpu/Log_Analysis/01_Normal_Fibonacci_Run/) | Correct execution trace, register state |
+| 02 | [Infinite Loop Detection](./01-single-threaded-cpu/Log_Analysis/02_Infinite_Loop_Detection/) | PC cycle detection, cycle limit enforcement |
+| 03 | [Division By Zero](./01-single-threaded-cpu/Log_Analysis/03_Division_By_Zero/) | Fault handling, trap mechanism |
+| 04 | [Stack Overflow](./01-single-threaded-cpu/Log_Analysis/04_Stack_Overflow/) | SP tracking, memory boundary violation |
+| 05 | [Illegal Opcode Fault](./01-single-threaded-cpu/Log_Analysis/05_Illegal_Opcode_Fault/) | Undefined instruction exception |
+| 06 | [Memory Out Of Bounds](./01-single-threaded-cpu/Log_Analysis/06_Memory_Out_Of_Bounds/) | Address space violation |
+| 07 | [Function Call & Return](./01-single-threaded-cpu/Log_Analysis/07_Function_Call_Return/) | Call stack discipline, link register use |
+| 08 | [Large Immediate Encoding](./01-single-threaded-cpu/Log_Analysis/08_Large_Immediate_Encoding/) | Sign extension, 12-bit immediate limits |
+| 09 | [Off-By-One Loop Bug](./01-single-threaded-cpu/Log_Analysis/09_Off_By_One_Loop_Bug/) | Flag-based branch condition errors |
+| 10 | [Flag Dependency Chain](./01-single-threaded-cpu/Log_Analysis/10_Flag_Dependency_Chain/) | Multi-instruction flag propagation |
 
 ---
 
@@ -386,7 +386,7 @@ The [`Questions.Md`](./Questions.Md) file contains a comprehensive bank organize
 ### Build & Run the CPU Simulator (Native Linux)
 
 ```bash
-cd 01_SingleThreaded_CPU/Implementation
+cd 01-single-threaded-cpu/Implementation
 
 # Build native binary
 make
@@ -401,7 +401,7 @@ python3 tools/assembler.py programs/test_fibonacci.asm programs/test_fibonacci.b
 ### Build & Run Under QEMU (ARM)
 
 ```bash
-cd 01_SingleThreaded_CPU/Implementation
+cd 01-single-threaded-cpu/Implementation
 
 # Cross-compile for ARM Cortex-A8
 make arm

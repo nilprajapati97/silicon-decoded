@@ -16,10 +16,10 @@ A systems-design reference exploring the connection between CPU architecture, op
 
 | Track | Focus |
 | :--- | :--- |
-| [Single-threaded CPU](01_SingleThreaded_CPU/) | Instruction execution, datapath, memory and ALU |
-| [Scheduler](02_Scheduler/) | Scheduling concepts and design |
-| [High-frequency ISR design](03_High_Frequency_ISR_Design_Guide/) | Interrupt handling and system responsiveness |
-| [Kernel development](04_Kernel_Devlopment/) | Low-level kernel concepts and experiments |
+| [Single-threaded CPU](01-single-threaded-cpu/) | Instruction execution, datapath, memory and ALU |
+| [Scheduler](02-scheduler/) | Scheduling concepts and design |
+| [High-frequency ISR design](03-high-frequency-isr-design/) | Interrupt handling and system responsiveness |
+| [Kernel development](04-kernel-development/) | Low-level kernel concepts and experiments |
 | [Technical questions](Questions.Md) | Review and interview preparation |
 
 ## Architecture roadmap
@@ -41,11 +41,11 @@ How does a sequence of bits turn into an arithmetic operation? Follow one instru
 
 | Topic | Question to keep in mind |
 | --- | --- |
-| [Architecture overview](01_SingleThreaded_CPU/Architecture/00_Overview.md) | Which blocks participate in executing an instruction? |
-| [Instruction set](01_SingleThreaded_CPU/Architecture/01_ISA.md) | Which bits specify the operation and operands? |
-| [Memory model](01_SingleThreaded_CPU/Architecture/02_Memory_Model.md) | How does the processor address data? |
-| [Arithmetic logic unit](01_SingleThreaded_CPU/Architecture/03_ALU.md) | How does the ALU select a result? |
-| [Decoder](01_SingleThreaded_CPU/Architecture/04_Decoder.md) | How does the opcode become control signals? |
+| [Architecture overview](01-single-threaded-cpu/Architecture/00_Overview.md) | Which blocks participate in executing an instruction? |
+| [Instruction set](01-single-threaded-cpu/Architecture/01_ISA.md) | Which bits specify the operation and operands? |
+| [Memory model](01-single-threaded-cpu/Architecture/02_Memory_Model.md) | How does the processor address data? |
+| [Arithmetic logic unit](01-single-threaded-cpu/Architecture/03_ALU.md) | How does the ALU select a result? |
+| [Decoder](01-single-threaded-cpu/Architecture/04_Decoder.md) | How does the opcode become control signals? |
 
 ## Try tracing an addition
 
