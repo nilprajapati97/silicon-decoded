@@ -112,7 +112,7 @@ sequenceDiagram
 ## Repository Structure
 
 ```
-01_SingleThreaded_CPU/
+01-single-threaded-cpu/
 ├── Architecture/          ← You are here
 │   ├── 00_Overview.md
 │   ├── 01_ISA.md
